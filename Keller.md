@@ -17,4 +17,4 @@
 | K10 | 2D | Tilemap, Paralax(hintergrund) |
 | K11 | 2D | Partikel |
 | K12 | 2D | Animation |
-| K13 | -eventuell 3D Aninmation, Showcase, Demo ???? |
+| K13 |  | eventuell 3D Aninmation, Showcase, Demo ???? |
