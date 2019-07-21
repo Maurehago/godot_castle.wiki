@@ -1,2 +1,2 @@
 * [Keller](https://github.com/Maurehago/godot_castle/wiki/Keller)
-* Seite 2
+* [Erdgeschoss](https://github.com/Maurehago/godot_castle/wiki/Erdgeschoss)
