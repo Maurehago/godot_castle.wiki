@@ -10,23 +10,9 @@
 | K04 | 3D | - Partikel |
 | K05 | 3D | - Material, Shader |
 | K06 | 3D | - eventuell noch erweiterung Physik |
-K07
-2D
-- Aufbau einer Szene, Kamera, Szenenwechsel, Ausgabefenster, HUD
-K08
-2D
-- Objekt als Player, Lokal, Global, Bewegung, Drehung, Eingabegeräte, Signale
-K09
-2D
-- Physik, Kollision, Abhängigkeiten, Einschränkung, RayStrahl ???
-K10
-2D
-- Tilemap, Paralax(hintergrund)
-K11
-2D
-- Partikel, Animation
-K12
-
-
-K13
-eventuell 3D Aninmation, Showcase, Demo ????
+| K07 | 2D | - Aufbau einer Szene, Kamera, Szenenwechsel, Ausgabefenster, HUD |
+| K08 | 2D | - Objekt als Player, Lokal, Global, Bewegung, Drehung, Eingabegeräte, Signale |
+| K09 | 2D | - Physik, Kollision, Abhängigkeiten, Einschränkung, RayStrahl ??? |
+| K10 | 2D | - Tilemap, Paralax(hintergrund) |
+| K11 | 2D | - Partikel, Animation |
+| K12 | K13 | -eventuell 3D Aninmation, Showcase, Demo ???? |
