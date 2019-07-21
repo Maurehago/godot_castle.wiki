@@ -1,2 +1,2 @@
 # Erdgeschoss
-![](https://github.com/Maurehago/godot_castle/blob/master/wiki/erdgeschoss.png)
+![](https://github.com/Maurehago/godot_castle/blob/master/wiki/Erdgeschoss.png)
