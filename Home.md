@@ -8,6 +8,6 @@ Jedes Talent, sei es auch noch so klein, wird benötigt um hinter diesen Mauern 
 
 Jeder der sich dieser Schwestern- und Brüderschaft anschließt, wird auf Ewig in der großen Halle, der Ahnengalerie zu finden sein.
 
-Nach dem Glanz haften Ausbau der Innenräume sind noch Gärten und Außenbereiche geplant.
+Nach dem Glanzhaften Ausbau der Innenräume sind noch Gärten und Außenbereiche geplant.
 
 Lasst uns gemeinsam eine große Techdemo und eine standhafte Burg bauen, damit niemand mehr es wage, den ehrwürdigen Namen Godot‘s auch nur in frage zu stellen.
