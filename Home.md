@@ -1,15 +1,13 @@
-# Godot Castle
+Hallo Community,
 
-Godot Community Projekt
+zur Verteidigung des Guten Namens von Godot, baut eine kleine Gruppe von tapferen Bauherren an Godot Castle.
 
-Bei diesem Vorhaben geht es darum zu zeigen was mit Godot möglich ist.
+Immer wieder versuchen böse Zungen, den edlen Namen Godot‘s und dessen 3D-Engine in den Schmutz zu ziehen. Als wehrhafte Festung und als Beweis seiner stärke, brauchen wir jede tapfere Hand!
 
-Es sollen unterschiedliche Techniken vorgestellt und an einem Beispiel beschrieben werden. Die Idee welche hinter diesem Projekt steckt, ist in Form von einer Gemeinschaftsarbeit, gängige Methoden aus den unterschiedlichen Bereichen aufzuzeigen. Angefangen von der Modellierung, Texturierung bis hin zur Programmierung.
+Jedes Talent, sei es auch noch so klein, wird benötigt um hinter diesen Mauern den Anglitz zu erzeugen, den dieser Engine gerecht wird. Hierbei werden in den Kellergewölben Tutorials bezüglich der Engine zu finden sein. In der gesamten Burg sollen letztendlich möglichst fiele unterschiedliche Techniken ihr zuhause finden. Hierdurch steht für alle Hilfesuchenden einen Ort der Erkenntnis bereit, denn die Skripte sind offenliegend.
 
-Besonders den optimalen Workflow wollen wir ausarbeiten und dokumentieren.
+Jeder der sich dieser Schwestern- und Brüderschaft anschließt, wird auf Ewig in der großen Halle, der Ahnengalerie zu finden sein.
 
-Für jedes Thema wird es eigene Räume geben. Es werden beispielsweise Shader vorgestellt und Materialien gezeigt. In der Bibliothek werden Bücher über jegliche Informationen im weitesten Sinne über Godot zu finden sein. Inwieweit wir hier das bestehende [Wiki](http://godot-wiki.neo-gamefactory.com/doku.php) mit einfließen lassen, ist noch nicht geklärt.
+Nach dem Glanz haften Ausbau der Innenräume sind noch Gärten und Außenbereiche geplant.
 
-Da es sich um ein lang angelegtes Projekt handelt, vielleicht wird es nie fertig, besteht auch kein Zeitdruck.
-
-Wir laden Dich herzlich ein, an diesem Projekt mitzuwirken.
+Lasst uns gemeinsam eine große Techdemo und eine standhafte Burg bauen, damit niemand mehr es wage, den ehrwürdigen Namen Godot‘s auch nur in frage zu stellen.
