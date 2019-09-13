@@ -1,11 +1,11 @@
 Bei dem Projekt Godot-Castle sollen ja mehrere User die Einrichtung der Räume vorantreiben. Damit wir uns hierbei nicht gegenseitig ins Gehege kommen, können User sich einen Raum reservieren. Dieser Raum hat eine eigene Szene und liegt in einem eigenen Verzeichnis wodurch es somit zu keinerlei Überschneidungen mit anderen Usern kommen kann.
 
 Im Projektverzeichnis befindet sich das Verzeichnis Burg.
-Burg
-	Dach
-	Obergeschoss
-	Stock
-	Erdgeschoss
+Burg\\
+	Dach\\
+	Obergeschoss\\
+	Stock\\
+	Erdgeschoss\\
 	Keller
 		K00
 		K01
