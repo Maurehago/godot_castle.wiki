@@ -24,16 +24,18 @@ Zum anderen hat jeder Raum eine Godot-entsprechende Thematik zugewiesen. Die ent
 
 Diese Szenen werden in Vitrinen ausgestellt, welche noch zusätzlich in den Räumen Platz finden müssen.
 Eine zu verwendende Vitrine findest Du im Verz:
-	project\preflab\vitrine_01
+
+project\preflab\vitrine_01
 
 Die in diesem Verzeichnis enthaltene Szene, kann so in Deine Szene in Godot gezogen und platziert werden.
-Im Inspektor finden wir drei Zeilen unter Script Variables, in der wir bis zu drei Schulungs-Szenen in diese Vitrine einbinden können.
-Die entsprechende Pfadangabe lautet:
-	res://Burg/Keller/K??/Szene??.tscn
+Im Inspektor finden wir drei Zeilen unter Script Variables, in der wir bis zu drei Schulungs-Szenen in diese Vitrine einbinden können. Die entsprechende Pfadangabe lautet:
+
+res://Burg/Keller/K??/Szene??.tscn
 
 Die vierte Zeile ist für eine PNG-Grafik vorgesehen, welche in der Vitrine ausliegt und verdeutlicht welche Schulungs-Szenen enthalten sind.
 Die entsprechende Pfadangabe lautet:
-	res://Burg/Keller/K??/bild.png
+
+res://Burg/Keller/K??/bild.png
 
 Damit wir es ermöglichen die Schulungs-Szene wieder zu verlassen, müssen wir dieser noch ein Skript mitgeben, welches wir wie folgt erweitern:
 
