@@ -36,6 +36,7 @@ Die entsprechende Pfadangabe lautet:
 	res://Burg/Keller/K??/bild.png
 
 Damit wir es ermöglichen die Schulungs-Szene wieder zu verlassen, müssen wir dieser noch ein Skript mitgeben, welches wir wie folgt erweitern:
+
 	func _process(delta):
 		if Input.is_action_pressed("SzeneReader"):
 			get_node("/root/AutoLoad").zu_SzeneReader()
