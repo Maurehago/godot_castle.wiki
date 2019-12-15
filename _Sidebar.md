@@ -5,3 +5,4 @@
 * [1. Stock](https://github.com/Maurehago/godot_castle/wiki/Stock01)
 
 [Workflow Raumvergabe](https://github.com/Maurehago/godot_castle/wiki/Workflow-Raumvergabe)
+* [Vitrine](https://github.com/Maurehago/godot_castle/wiki/Workflow-Raumvergabe#vitrine)
