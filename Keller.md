@@ -2,6 +2,10 @@
 
 ![](https://github.com/Maurehago/godot_castle/blob/master/wiki/keller.png)
 
+Der Keller teilt sich auf in linken und rechten Flügel. Angedacht ist den rechten Flügel für 2D zu verwenden und der linke Flügel ist für 3D vorgesehen.
+
+Zur Zeit ist lediglich der Raum 07 belegt. In diesem befinden sich vier Vitrinen mit jeweils drei 2d-Szenen.
+
 | Raum | Art | Thema |
 | --- | --- | --- | 
 | K00 | Beschreibung | Übersicht über „Godot Castle“ | 
