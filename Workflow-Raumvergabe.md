@@ -20,6 +20,8 @@ In diesem Verzeichnis befindet sich ebenfalls eine Szene mit der gesamten Etage.
 
 Du kannst Dich in diesem Raum auf zweierlei Arten austoben. Zum einen kannst Du den Raum mit Möbeln ausstatten. (Vielleicht ein wenig Absprache im Discord-Kanal betreiben, wenn alle Räume eine Folterkammer beinhalten, könnte es langweilig werden.)
 
+
+# Vitrine
 Zum anderen hat jeder Raum eine Godot-entsprechende Thematik zugewiesen. Die entsprechende Zuweisung der Thematik findest Du hier im [GitHub Wiki](https://github.com/Maurehago/godot_castle/wiki/Keller). Hierfür werden eigenständige Szenen benötigt, welche diesem Thema entsprechen und als schulungsmaterial dienen soll.
 
 Diese Szenen werden in Vitrinen ausgestellt, welche noch zusätzlich in den Räumen Platz finden müssen.
