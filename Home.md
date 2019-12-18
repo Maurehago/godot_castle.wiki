@@ -1,5 +1,5 @@
 Hallo Community,
-![](https://github.com/Maurehago/godot_castle/blob/master/wiki/Kundmachung_transparent.jpg)
+![Kundmachung](https://github.com/Maurehago/godot_castle/blob/master/wiki/Kundmachung_transparent.png)
 zur Verteidigung des Guten Namens von Godot, baut eine kleine Gruppe von tapferen Bauherren an Godot Castle.
 
 Immer wieder versuchen böse Zungen, den edlen Namen Godot‘s und dessen 3D-Engine in den Schmutz zu ziehen. Als wehrhafte Festung und als Beweis seiner stärke, brauchen wir jede tapfere Hand!
