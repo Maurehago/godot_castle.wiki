@@ -1,5 +1,5 @@
 # Godot Castle
-[Kundmachung](https://github.com/Maurehago/godot_castle/wiki)
+[Kundmachung](https://github.com/Maurehago/godot_castle/wiki)  
 [Wissenwertes](https://github.com/Maurehago/godot_castle/wiki/Einiges-Wissenswerte-%C3%BCber-Godot-Castle)
 * [Keller](https://github.com/Maurehago/godot_castle/wiki/Keller)
   * [Beschreibung der Kellerräume](https://github.com/Maurehago/godot_castle/wiki/keller_raum_beschreibung)
