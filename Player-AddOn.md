@@ -1,5 +1,6 @@
 Innerhalb der Burg, ist es auch gut zu wissen, wie das Player-AddOn grundsätzlich funktioniert. Dieses AddOn beinhaltet ein  LoD (Level of Detail). Je nach Entfernung zu den jeweiligen Räumen, werden diese in unterschiedlichen Detailstufen angezeigt. Funktionieren tut das ganze so:
-![LOD-Bereiche](https://github.com/Maurehago/godot_castle/blob/master/wiki/LOD.png)
+![LOD-Bereiche](https://github.com/Maurehago/godot_castle/blob/master/wiki/LOD.png)  
+
 Um den Spieler herum existieren drei Sichtweiten.
 Befindet sich das Objekt innerhalb des Bereiches LOD0, ist es bereits sehr nahe und es sollte dann ein sehr detailliertes Mesh benutzen. Viele Details gleich rechenintensiv. Ist das Objekt jedoch weiter weg, zum Beispiel im Bereich LOD1, können wir gröbere Modelle Verwenden. Entsprechend können wir im LOD2 die Modelle wenn sie klein sind, ganz weglassen oder bei größeren Objekten diese entsprechend Detaillos darstellen.
 
