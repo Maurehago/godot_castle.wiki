@@ -8,7 +8,7 @@ Diese Szenen sind in der Regel selbst erklärend oder es sind kurze Infotexte ei
 Über die Taste [TAB] wechseln wir in einen sogenannten SzenenReder. Hier erhalten wir Einblick in die Node-Struktur. Die einzelnen Nodes sind anklickbar und so erhalten wir die damit verknüpften Skripte und dessen Parameter aus dem Inspektor. Durch erneutes drücken der Taste [TAB] gelangen wir wieder in die Beispiel-Szene.
 
 Mit der Taste[Ende] (oberhalb der Cursortasten) gelangen wir wieder in die Burg und können dort unseren Weg fortsetzen.
-
+![Tasten_AutoLoad](https://github.com/Maurehago/godot_castle/blob/master/wiki/Tastatur_de.png)
 Im späteren Verlauf sollen in der Bibliothek Tutorials zu finden sein, welche mit einer Datenbank Katalogisiert werden.
 
 Ab hier wird es für Nutzer der Burg uninteressant, für dessen Ersteller aber um so interessanter.
