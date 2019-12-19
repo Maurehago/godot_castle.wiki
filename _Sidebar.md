@@ -1,4 +1,4 @@
-[Godot Castle](https://github.com/Maurehago/godot_castle/wiki)
+[Kundmachung](https://github.com/Maurehago/godot_castle/wiki)
 * [Keller](https://github.com/Maurehago/godot_castle/wiki/Keller)
   * [Beschreibung der Kellerräume](https://github.com/Maurehago/godot_castle/wiki/keller_raum_beschreibung)
 * [Erdgeschoss](https://github.com/Maurehago/godot_castle/wiki/Erdgeschoss)
