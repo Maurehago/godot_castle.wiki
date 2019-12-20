@@ -4,7 +4,7 @@ Innerhalb der Burg, ist es auch gut zu wissen, wie das Player-AddOn grundsätzli
 Um den Spieler herum existieren drei Sichtweiten.
 Befindet sich das Objekt innerhalb des Bereiches LOD0, ist es bereits sehr nahe und es sollte dann ein sehr detailliertes Mesh benutzen. Viele Details gleich rechenintensiv. Ist das Objekt jedoch weiter weg, zum Beispiel im Bereich LOD1, können wir gröbere Modelle Verwenden. Entsprechend können wir im LOD2 die Modelle wenn sie klein sind, ganz weglassen oder bei größeren Objekten diese entsprechend Detaillos darstellen.
 
-Befindet sich in einem Raum eine LOD_area können wir die darin enthaltenen Objekte entsprechend drei mal Modellieren und in die jeweiligen Verzeichnisse ablegen.
+Befindet sich in einem Raum eine LOD_area können wir die darin enthaltenen Objekte entsprechend drei mal Modellieren und in die jeweiligen Verzeichnisse ablegen. Befindet sich das LOD_area beispielsweise innerhalb von LOD0 werden die Modelle Angezeigt, welche sich im gleichnamigen Verzeichnis befinden. Selbiges Verhalten bei den anderen beiden LOD-Bereichen.
 
 Der Player benutzt hierbei die Kollisionen, welche wir nicht mehr zusätzlich in Anspruch nehmen können. Um aber dennoch auf das unmittelbare Umfeld Einfluss zu nehmen, stellt das AddOn zwei Funktionen bereit, welche einen Ray-Strahl in Sichtrichtung verwendet. Dieser Strahl ist in etwa eine Armlänge lang.
 
