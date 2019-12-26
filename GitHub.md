@@ -47,6 +47,7 @@ Einstelle, werden künftig alle neuen Projekte in diesen Ordner gespeichert.
 git clone https://github.com/Maurehago/godot_castle.git Documents/Godot/godot_castle
 
 wir können zwar die oben aufgeführte Zeile mit [Strg]+[C] kopieren, jedoch nicht in Git Bash einfügen. Doch mit der [RMT] können wir über das Pulldown Menü den Punkt “Einfügen“ auswählen und so uns die Abtipperei sparen. Nach einem [Return] sollte der download beginnen.
+![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub01.png)
 
 ## Eine Idee einwerfen (Issues)
 ## Eigenen Zweig anlegen (Bruch)
