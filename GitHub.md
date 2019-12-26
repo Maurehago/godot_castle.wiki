@@ -37,10 +37,20 @@ Bei GitHub anmelden auf die folgende Seite gehen:
 https://github.com/Maurehago/godot_castle  
 Oben rechts sind diese Buttons zu sehen, hier klicken wir auf “Fork“ und erstellen uns eine eigene Kopie des Projektes.
 ![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub01.png)
-Dieser Vorgang wird eine kurze Zeit in Anspruch nehmen. Diese Kopie wird sich von der Originalseite hauptsächlich dadurch unterscheiden, dass oben links Dein Name gefolgt von /godot_castle steht. Rechts befindet sich ein grüner Button “Clone or download“ diesen einmal drücken wodurch sich ein Dialogfenster öffnet
+Dieser Vorgang wird eine kurze Zeit in Anspruch nehmen. Diese Kopie wird sich von der Originalseite hauptsächlich dadurch unterscheiden, dass oben links Dein Name gefolgt von /godot_castle steht. 
 ![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub02.png)
+Rechts befindet sich ein grüner Button “Clone or download“ diesen einmal drücken wodurch sich ein Dialogfenster öffnet
 ![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub03.png)
+Neben den Link befindet sich der markierte Button, welchen wir einmal drücken und hierdurch den Link in die Zwischenablage packen.
 
+In den Git Bash wechseln und dort:
+    • “git clone “ eingeben
+    • danach [RMT] über das Pulldown Menü den Punkt “Einfügen“ auswählen
+    • dann die Zeile mit “ Documents/Godot/godot_castle“ vervollständigen
+    • [Return]
+
+git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
+Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.
 
 ## Eine Idee einwerfen (Issues)
 ## Eigenen Zweig anlegen (Bruch)
