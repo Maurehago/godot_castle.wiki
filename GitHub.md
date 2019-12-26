@@ -43,14 +43,14 @@ Rechts befindet sich ein grüner Button “Clone or download“ diesen einmal dr
 ![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub03.png)  
 Neben den Link befindet sich der markierte Button, welchen wir einmal drücken und hierdurch den Link in die Zwischenablage packen.
 
-In den Git Bash wechseln und dort:
+In den **Git Bash** wechseln und dort:
 * “git clone “ eingeben
 * danach [RMT] über das Pulldown Menü den Punkt “Einfügen“ auswählen
 * dann die Zeile mit “ Documents/Godot/godot_castle“ vervollständigen
 * [Return]
 
-git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.
+git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 
 ## Eine Idee einwerfen (Issues)
 ## Eigenen Zweig anlegen (Bruch)
