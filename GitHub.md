@@ -34,20 +34,13 @@ wir können zwar die oben aufgeführte Zeile mit [Strg]+[C] kopieren, jedoch nic
 
 ### Mit der Möglichkeit Änderungen später hochzuladen:
 Bei GitHub anmelden auf die folgende Seite gehen:  
-https://github.com/Maurehago/godot_castle
-
-## Projekt von GitHub runter laden.
-Godot speichert seine Projekte im Verzeichnis Eigene Dateien(Documents). Um hier ein wenig Ordnung reinzubringen, speicher ich alle Godot-Projekte zusammen in einem Ordner. Ganz originell, nenne ich dieses Verzeichnis “godot“.
-
-Wenn ich in Godot => Menü(Editor) ⇒ Menüpunkt(Editoreinstellungen)
-Im Dialogfenster : Filesystem ⇒ Directories ⇒  
-Default Project Path = C:\Users\???\Documents\Godot
-Einstelle, werden künftig alle neuen Projekte in diesen Ordner gespeichert.
-
-git clone https://github.com/Maurehago/godot_castle.git Documents/Godot/godot_castle
-
-wir können zwar die oben aufgeführte Zeile mit [Strg]+[C] kopieren, jedoch nicht in Git Bash einfügen. Doch mit der [RMT] können wir über das Pulldown Menü den Punkt “Einfügen“ auswählen und so uns die Abtipperei sparen. Nach einem [Return] sollte der download beginnen.
+https://github.com/Maurehago/godot_castle  
+Oben rechts sind diese Buttons zu sehen, hier klicken wir auf “Fork“ und erstellen uns eine eigene Kopie des Projektes.
 ![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub01.png)
+Dieser Vorgang wird eine kurze Zeit in Anspruch nehmen. Diese Kopie wird sich von der Originalseite hauptsächlich dadurch unterscheiden, dass oben links Dein Name gefolgt von /godot_castle steht. Rechts befindet sich ein grüner Button “Clone or download“ diesen einmal drücken wodurch sich ein Dialogfenster öffnet
+![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub02.png)
+![](https://github.com/Maurehago/godot_castle/blob/master/wiki/GitHub03.png)
+
 
 ## Eine Idee einwerfen (Issues)
 ## Eigenen Zweig anlegen (Bruch)
