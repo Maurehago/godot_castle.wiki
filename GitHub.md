@@ -49,7 +49,7 @@ In den **Git Bash** wechseln und dort:
 * dann die Zeile mit “ Documents/Godot/godot_castle“ vervollständigen
 * [Return]
 
-Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.
+Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.  
 git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 
 ## Eine Idee einwerfen (Issues)
