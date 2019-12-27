@@ -52,8 +52,10 @@ In den **Git Bash** wechseln und dort:
 Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.  
 git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 
-## Eine Idee einwerfen (Issues)
 ## Eigenen Zweig anlegen (Bruch)
+
+## Eine Idee einwerfen (Issues)
+
 ## Änderungen speichern(Commit)
 => bezug auf Issues
 ## Zu älteren ständen wechseln
