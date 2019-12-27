@@ -51,7 +51,16 @@ cd Documents\Godot\godot_castle
 git remote add upstream https://github.com/maurehago/godot_castle  
 git fetch upstream
 
-## Eine Idee einwerfen (Issues)
+Eine Idee einwerfen (Issues)
+An dieser Stelle könnten wir fleißig am Projekt herumbasteln und nach belieben die lokalen Daten abändern. Da wir aber die Änderungen nachher wieder zurückfließen lassen möchten, ist es sinnvoll zunächst zu fragen ob diese Änderungen überhaupt erwünscht sind.
+
+Hier kommen die Issues ins Spiel.
+Auf der Webseite https://github.com/maurehago/godot_castle ist oben im Menü ein Reiter mit Issues zu sehen, auf den klicken wir jetzt. Die Seite zeigt uns jetzt alle Issues(Aufgaben) welche noch zu erledigen sind. Diese Liste können wir noch erweitern mit dem 
+grünen Button “new Issues“.
+In das Eingabeformular geben wir Titel und eine Beschreibung ein
+Abschließen wir die Aufgabe mit dem grünen Button“Submit new issue“.
+
+Merken sollten wir uns die Nummer hinter dem Titel und dem #.
 
 ## Änderungen speichern(Commit)
 => bezug auf Issues
