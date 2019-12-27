@@ -63,7 +63,20 @@ Abschließen wir die Aufgabe mit dem grünen Button“Submit new issue“.
 Merken sollten wir uns die Nummer hinter dem Titel und dem #.
 
 ## Änderungen speichern(Commit)
-=> bezug auf Issues
+Wann immer wir einige zusammenhängende Änderungen vorgenommen haben, sollten wir diese sowohl speichern als auch an Git übermitteln. Hierzu müssen wir Git mitteilen, um welche geänderten Dateien es sich handelt. Um sich die Arbeit zu erleichtern geben wir einfach folgendes an:
+
+git add .
+
+Als nächsten Schritt müssen wir dann noch die Änderungen mit Commit(überstellen) übertragen.
+
+Git commit -a -m “Beschreibung“
+
+Erledigen wir mit diesen Änderungen auch eine Issues(Aufgabe) können wir dessen Nummer im Beschreibungstext mit angeben:
+
+Git commit -a -m “Beschreibung fix: #4“
+
+Hierdurch wird die Aufgabe unter Issues automatisch geschlossen, wenn dieser Fork mit dem Master zusammengebracht wird.
+
 ## Zu älteren ständen wechseln
 ## Eigenen Zweig von Master aktualisieren
 ## Eigenen Zweig nach GitHub laden
