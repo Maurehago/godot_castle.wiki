@@ -51,8 +51,6 @@ cd Documents\Godot\godot_castle
 git remote add upstream https://github.com/maurehago/godot_castle  
 git fetch upstream
 
-## Eigenen Zweig anlegen (Bruch)
-
 ## Eine Idee einwerfen (Issues)
 
 ## Änderungen speichern(Commit)
