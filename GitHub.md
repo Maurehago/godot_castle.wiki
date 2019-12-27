@@ -45,6 +45,8 @@ Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.
 git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 
 ### Git mitteilen wo das Projekt ursprünglich herkommt
+Im **Git Bash** zunächst ins Projektverzeichnis wechseln und die Quelle festlegen. 
+
 cd Documents\Godot\godot_castle  
 git remote add upstream https://github.com/maurehago/godot_castle  
 git fetch upstream
