@@ -84,11 +84,11 @@ git log
 
 listet alle vorhandenen Commits auf. Und diese Liste kann sehr lang sein. Deswegen wird die Ausgabe jede Seite angehalten. Mit [Return] blättern wir eine Seite weiter und gelangen so immer weiter zum Anfang des Projekts. Die Auflistung können wir mit [q] abbrechen. 
 
-Diese Auflistung hat folgende Zeilen:
-commit Hashtag
-Autor
-Datum
-Beschreibungen
+Diese Auflistung hat folgende Zeilen:  
+commit Hashtag  
+Autor  
+Datum  
+Beschreibungen  
 
 Bei der Angabe des Hashtag brauchen wir nur die ersten 4-5 Nummern oder Buchstaben angeben.
 
@@ -96,7 +96,7 @@ git checkout Hashtag
 
 und schon ist das gesamte Projektverzeichnis auf diesen Zeitpunkt zurück gesetzt.
 
-Wollen wir von diesem Punkt weitermachen und alle NEUEREN Speicherpunkte löschen:
+Wollen wir von diesem Punkt weitermachen und alle NEUEREN Speicherpunkte löschen:  
 !!!!Achtung hier gibt es kein zurück mehr!!!
 
 git reset --hard Hashtag
