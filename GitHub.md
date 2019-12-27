@@ -69,11 +69,11 @@ git add .
 
 Als nächsten Schritt müssen wir dann noch die Änderungen mit Commit(überstellen) übertragen.
 
-Git commit -a -m “Beschreibung“
+git commit -a -m “Beschreibung“
 
 Erledigen wir mit diesen Änderungen auch eine Issues(Aufgabe) können wir dessen Nummer im Beschreibungstext mit angeben:
 
-Git commit -a -m “Beschreibung fix: #4“
+git commit -a -m “Beschreibung fix: #4“
 
 Hierdurch wird die Aufgabe unter Issues automatisch geschlossen, wenn dieser Fork mit dem Master zusammengebracht wird.
 
