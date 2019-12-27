@@ -44,6 +44,11 @@ In den **Git Bash** wechseln und dort:
 Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.  
 git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 
+### Git mitteilen wo das Projekt ursprünglich herkommt
+cd Documents\Godot\godot_castle
+git remote add upstream https://github.com/maurehago/godot_castle
+git fetch upstream
+
 ## Eigenen Zweig anlegen (Bruch)
 
 ## Eine Idee einwerfen (Issues)
