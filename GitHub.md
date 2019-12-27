@@ -19,7 +19,7 @@ git config --list
 Godot speichert seine Projekte im Verzeichnis Eigene Dateien(Documents).
 Um hier ein wenig Ordnung reinzubringen, speicher ich alle Godot-Projekte zusammen in einem Ordner. Ganz originell, nenne ich dieses Verzeichnis “godot“.
 
-Wenn ich in Godot => Menü(Editor) ⇒ Menüpunkt(Editoreinstellungen)
+Wenn ich in Godot => Menü(Editor) ⇒ Menüpunkt(Editoreinstellungen)  
 Im Dialogfenster : Filesystem ⇒ Directories ⇒
 Default Project Path = C:\Users\???\Documents\Godot
 Künftig werden alle neuen Projekte in diesen Ordner gespeichert.
