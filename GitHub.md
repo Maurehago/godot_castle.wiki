@@ -25,14 +25,6 @@ Default Project Path = C:\Users\???\Documents\Godot
 Künftig werden alle neuen Projekte in diesen Ordner gespeichert.
 
 ## Projekt von GitHub(global) runter laden
-
-### ohne die Möglichkeit Änderungen später hochzuladen:
-
-git clone https://github.com/Maurehago/godot_castle.git Documents/Godot/godot_castle
-
-wir können zwar die oben aufgeführte Zeile mit [Strg]+[C] kopieren, jedoch nicht in Git Bash einfügen. Doch mit der [RMT] können wir über das Pulldown Menü den Punkt “Einfügen“ auswählen und so uns die Abtipperei sparen. Nach einem [Return] sollte der download beginnen.
-
-### Mit der Möglichkeit Änderungen später hochzuladen:
 Bei GitHub anmelden auf die folgende Seite gehen:  
 https://github.com/Maurehago/godot_castle  
 Oben rechts sind diese Buttons zu sehen, hier klicken wir auf “Fork“ und erstellen uns eine eigene Kopie des Projektes.
