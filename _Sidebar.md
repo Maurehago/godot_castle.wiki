@@ -1,4 +1,6 @@
 # Godot Castle
+
+[Home](https://github.com/Maurehago/godot_castle/wiki/Home)  
 [Kundmachung](https://github.com/Maurehago/godot_castle/wiki/Kundmachung)  
 [Wissenwertes](https://github.com/Maurehago/godot_castle/wiki/Einiges-Wissenswerte-%C3%BCber-Godot-Castle)  
 [GitHub](https://github.com/Maurehago/godot_castle/wiki/GitHub)  
