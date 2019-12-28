@@ -1,7 +1,7 @@
 # Godot Castle
 [Kundmachung](https://github.com/Maurehago/godot_castle/wiki/Kundmachung)  
-[GitHub](https://github.com/Maurehago/godot_castle/wiki/GitHub)  
 [Wissenwertes](https://github.com/Maurehago/godot_castle/wiki/Einiges-Wissenswerte-%C3%BCber-Godot-Castle)  
+[GitHub](https://github.com/Maurehago/godot_castle/wiki/GitHub)  
 [Verzeichnis](https://github.com/Maurehago/godot_castle/wiki/Verzeichnis)  
 [Player-AddOn](https://github.com/Maurehago/godot_castle/wiki/Player-AddOn)  
 [Material](https://github.com/Maurehago/godot_castle/wiki/Material)  
