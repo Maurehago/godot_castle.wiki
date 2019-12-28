@@ -15,7 +15,9 @@ git config --global user.email max@mustermann.de
 ```
 
 Überprüfen der gemachten Einstellungen:  
+```
 git config --list  
+```
 
 ## Godot-Projekt-Ordner anlegen
 Godot speichert seine Projekte im Verzeichnis Eigene Dateien(Documents).
@@ -44,16 +46,20 @@ In den **Git Bash** wechseln und dort:
 * [Return]
 
 Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.  
+```
 git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
+```
 
 ### Git mitteilen wo das Projekt ursprünglich herkommt
 Im **Git Bash** zunächst ins Projektverzeichnis wechseln und die Quelle festlegen. 
 
+```
 cd Documents\Godot\godot_castle  
 git remote add upstream https://github.com/maurehago/godot_castle  
 git fetch upstream
+```
 
-Eine Idee einwerfen (Issues)
+## Eine Idee einwerfen (Issues)
 An dieser Stelle könnten wir fleißig am Projekt herumbasteln und nach belieben die lokalen Daten abändern. Da wir aber die Änderungen nachher wieder zurückfließen lassen möchten, ist es sinnvoll zunächst zu fragen ob diese Änderungen überhaupt erwünscht sind.
 
 Hier kommen die Issues ins Spiel.
@@ -66,24 +72,24 @@ Merken sollten wir uns die Nummer hinter dem Titel und dem #.
 
 ## Änderungen speichern(Commit)
 Wann immer wir einige zusammenhängende Änderungen vorgenommen haben, sollten wir diese sowohl speichern als auch an Git übermitteln. Hierzu müssen wir Git mitteilen, um welche geänderten Dateien es sich handelt. Um sich die Arbeit zu erleichtern geben wir einfach folgendes an:
-
+```
 git add .
-
+```
 Als nächsten Schritt müssen wir dann noch die Änderungen mit Commit(überstellen) übertragen.
-
+```
 git commit -a -m “Beschreibung“
-
+```
 Erledigen wir mit diesen Änderungen auch eine Issues(Aufgabe) können wir dessen Nummer im Beschreibungstext mit angeben:
-
+```
 git commit -a -m “Beschreibung fix: #4“
-
+```
 Hierdurch wird die Aufgabe unter Issues automatisch geschlossen, wenn dieser Fork mit dem Master zusammengebracht wird.
 
 ## Zu älteren Ständen zurückspringen
 Wozu betreiben wir den ganzen aufwand eigentlich? Bauen wir versehentlich ein Fehler ein, können wir zu jedem älteren Commit-Speicherpunkt zurückspringen. Deswegen ist es auch so wichtig Aussagekräftige Commit “Beschreibungen“ zu machen. Wenn wir bereits einige Commits gemacht haben, können wir dies ganz einfach testen.
-
+```
 git log
-
+```
 listet alle vorhandenen Commits auf. Und diese Liste kann sehr lang sein. Deswegen wird die Ausgabe jede Seite angehalten. Mit [Return] blättern wir eine Seite weiter und gelangen so immer weiter zum Anfang des Projekts. Die Auflistung können wir mit [q] abbrechen. 
 
 Diese Auflistung hat folgende Zeilen:  
@@ -93,29 +99,27 @@ Datum
 Beschreibungen  
 
 Bei der Angabe des Hashtag brauchen wir nur die ersten 4-5 Nummern oder Buchstaben angeben.
-
+```
 git checkout Hashtag
-
+```
 und schon ist das gesamte Projektverzeichnis auf diesen Zeitpunkt zurück gesetzt.
 
 Wollen wir von diesem Punkt weitermachen und alle NEUEREN Speicherpunkte löschen:  
 !!!!Achtung hier gibt es kein zurück mehr!!!
-
+```
 git reset --hard Hashtag
-
+```
 ## Eigenen Zweig von Master aktualisieren
 Genauso wie sich die lokale Kopie durch Deine Änderungen erweitert, genauso finden durch andere User Erweiterungen an dem Master- Repository statt. Um jetzt die lokale Kopie auf den aktuellsten Stand zu bringen, müssen wir nur folgende Schritte durchführen:
-
+```
 git remote -v
-
 git fetch upstream
-
 git merge upstream/master
-
+```
 ## Eigenen Zweig nach GitHub laden
 Alles was jetzt noch fehlt ist, unsere lokalen Änderungen nach Fertigstellung unserer Aufgabe, wieder zurück in unseren online Fork zu schreiben. Danach stellen wir eine Anfrage an das Master-Repository, zwecks zusammenfügen dieser beiden.
-
+```
 git push origin
-
+```
 Auf GitHub melden wir uns bei unserem Fork an und drücken da den Button “Pull request“. 
 Dieser Button befindet sich unterhalb des grünen Buttons, auf der rechten Seite.
