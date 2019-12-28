@@ -9,8 +9,10 @@ Hier [Git](https://git-scm.com/) runterladen und installieren.
 
 **Git Bash** aus dem Startmenü starten  
 die Identität mit folgenden Zeilen:  
-( git config --global user.name "Max Mustermann" )  
+```
+git config --global user.name "Max Mustermann" 
 git config --global user.email max@mustermann.de  
+´´´
 
 Überprüfen der gemachten Einstellungen:  
 git config --list  
