@@ -28,7 +28,7 @@ Um hier ein wenig Ordnung reinzubringen, speicher ich alle meine Godot-Projekte 
 Wenn ich in Godot => Menü(Editor) ⇒ Menüpunkt(Editoreinstellungen) auswähle gelange ich in ein Dialogfenster dort:  
 Filesystem ⇒ Directories ⇒ Default Project Path = C:\Users\???\Documents\Godot
 
-die drei ? muss ich entsprechend meines User-namens auf meinem System anpassen.
+die drei ? muss Du entsprechend deines User-namens auf meinem System anpassen.
 Künftig werden alle neuen Projekte in diesen Ordner gespeichert.
 
 ## Projekt von GitHub(global) runter laden
