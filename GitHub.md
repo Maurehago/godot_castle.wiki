@@ -52,6 +52,7 @@ Die Zeile sollte so aussehen, wobei die ??? den eigenen Namen ersetzen.
 ```
 git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 ```
+Eine goldene Regel besagt, man soll nie im Master direkt Änderungen vornehmen. Dies hier ist aber bereits eine Kopie des Masters. Und insofern würde ich hier an der lokalen Kopie direkt arbeiten. Also an unserem lokalen Master.
 
 ### Git mitteilen wo das Projekt ursprünglich herkommt
 Im **Git Bash** zunächst ins Projektverzeichnis wechseln und die Quelle festlegen. 
