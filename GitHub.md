@@ -54,7 +54,12 @@ git clone https://github.com/???/godot_castle.git Documents/Godot/godot_castle
 ```
 Eine goldene Regel besagt, man soll nie im Master direkt Änderungen vornehmen. Dies hier ist aber bereits eine Kopie des Masters. Und insofern würde ich hier an der lokalen Kopie direkt arbeiten. Also an unserem lokalen Master.
 
-### Git mitteilen wo das Projekt ursprünglich herkommt
+## Das Projekt in Godot importieren
+Nach dem starten von Godot gelangen wir in das Fenster Godot Engine – Projektverwaltung. Dort klicken wir auf den Button“Import“ auf der rechten Seite. Im Dialogfenster drücken wir auf den Button “Durchsuchen“.
+In der Liste der Verzeichnisse & Dateien suchen wir das Verzeichnis “godot_castle“ welches wir auswählen. Wir befinden uns jetzt im Projektverz von Godot Castle die für Godot benötigten Dateien finden wir in project weswegen wir dieses Verzeichnis als weiteres anklicken. Nun klicken wir die Datei projekt.godot mit einem doppelt [LMT] an.
+Jetzt noch den Button “Importieren & Bearbeiten“ und wir finden uns wenig später im Editor wieder.
+
+## Git mitteilen wo das Projekt ursprünglich herkommt
 Im **Git Bash** zunächst ins Projektverzeichnis wechseln und die Quelle festlegen. 
 
 ```
