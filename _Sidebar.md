@@ -8,9 +8,6 @@
 [Vitrine](https://github.com/Maurehago/godot_castle/wiki/Vitrinen)  
 [SzenenReder](https://github.com/Maurehago/godot_castle/wiki/SzenenReder)  
 
-[Workflow Raumvergabe](https://github.com/Maurehago/godot_castle/wiki/Workflow-Raumvergabe)
-* [Vitrine](https://github.com/Maurehago/godot_castle/wiki/Workflow-Raumvergabe#vitrine)
-
 ## Die Burg
 * [Keller](https://github.com/Maurehago/godot_castle/wiki/Keller)
   * [Beschreibung der Kellerräume](https://github.com/Maurehago/godot_castle/wiki/keller_raum_beschreibung)
