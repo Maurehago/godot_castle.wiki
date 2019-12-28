@@ -102,4 +102,18 @@ Wollen wir von diesem Punkt weitermachen und alle NEUEREN Speicherpunkte lösche
 git reset --hard Hashtag
 
 ## Eigenen Zweig von Master aktualisieren
+Genauso wie sich die lokale Kopie durch Deine Änderungen erweitert, genauso finden durch andere User Erweiterungen an dem Master- Repository statt. Um jetzt die lokale Kopie auf den aktuellsten Stand zu bringen, müssen wir nur folgende Schritte durchführen:
+
+git remote -v
+
+git fetch upstream
+
+git merge upstream/master
+
 ## Eigenen Zweig nach GitHub laden
+Alles was jetzt noch fehlt ist, unsere lokalen Änderungen nach Fertigstellung unserer Aufgabe, wieder zurück in unseren online Fork zu schreiben. Danach stellen wir eine Anfrage an das Master-Repository, zwecks zusammenfügen dieser beiden.
+
+git push origin
+
+Auf GitHub melden wir uns bei unserem Fork an und drücken da den Button “Pull request“. 
+Dieser Button befindet sich unterhalb des grünen Buttons, auf der rechten Seite.
