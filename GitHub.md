@@ -12,7 +12,7 @@ die Identität mit folgenden Zeilen:
 ```
 git config --global user.name "Max Mustermann" 
 git config --global user.email max@mustermann.de  
-´´´
+```
 
 Überprüfen der gemachten Einstellungen:  
 git config --list  
