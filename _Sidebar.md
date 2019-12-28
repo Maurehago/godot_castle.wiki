@@ -4,7 +4,7 @@
 [Wissenwertes](https://github.com/Maurehago/godot_castle/wiki/Einiges-Wissenswerte-%C3%BCber-Godot-Castle)  
 [Player-AddOn](https://github.com/Maurehago/godot_castle/wiki/Player-AddOn)  
 [Material](https://github.com/Maurehago/godot_castle/wiki/Material)  
-[Vitrine](https://github.com/Maurehago/godot_castle/wiki/Vitrinen)
+[Vitrine](https://github.com/Maurehago/godot_castle/wiki/Vitrinen)  
 [Workflow Raumvergabe](https://github.com/Maurehago/godot_castle/wiki/Workflow-Raumvergabe)
 * [Vitrine](https://github.com/Maurehago/godot_castle/wiki/Workflow-Raumvergabe#vitrine)
 
