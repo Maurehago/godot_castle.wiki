@@ -1,1 +1,3 @@
-SzenenReder
+## SzenenReder
+Der SzenenReder ließt die angegebene Datei “Szenenname.tscn“ aus. Zusätzlich ist es möglich einen Text in der Formatierung “BBCode“ anzufügen. Hierbei erhält die Datei den Namen “Szenenname.bbc“. Bei der BBC-Formatierung sind neben Schrift-Formatierung auch das einbinden von Bildern und Verlinkungen möglich. Nähere Angaben unter:
+[BBC-Formatierung](https://docs.godotengine.org/en/3.1/tutorials/gui/bbcode_in_richtextlabel.html "Godot-Anleitung BBC")
