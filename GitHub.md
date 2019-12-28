@@ -132,3 +132,5 @@ git push origin
 ```
 Auf GitHub melden wir uns bei unserem Fork an und drücken da den Button “Pull request“. 
 Dieser Button befindet sich unterhalb des grünen Buttons, auf der rechten Seite.
+
+Nun kann es einige Zeit dauern, bis ein Admin sich die Änderungen angesehen hat und beide Versionen zusammenbringt. Wenn dies geschehen ist, sollte man die Punkte unter “Eigenen Zweig von Master aktualisieren“ nochmals durcharbeiten. 
