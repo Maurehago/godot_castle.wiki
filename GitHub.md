@@ -8,7 +8,8 @@ Hier [Git](https://git-scm.com/) runterladen und installieren.
 Änderungen in den Voreinstellungen sollten wohl überdacht sein!
 
 **Git Bash** aus dem Startmenü starten  
-die Identität mit folgenden Zeilen:  
+Start => Git => Git Bash  
+die Identität mit folgenden Zeilen einmalig einrichten:  
 ```
 git config --global user.name "Max Mustermann" 
 git config --global user.email max@mustermann.de  
@@ -23,7 +24,7 @@ git config --list
 Die hier vorgestellte Vorgehensweise bezieht sich auf das Betriebssystem Windows und ist als Empfehlung zu verstehen. Weichst Du von diesem Weg ab, musst Du entsprechend den Pfad in der weiteren Beschreibung anpassen.
 
 Godot speichert seine Projekte im Verzeichnis Eigene Dateien(Documents).
-Um hier ein wenig Ordnung reinzubringen, speicher ich alle meine Godot-Projekte zusammen in einem Ordner. Ganz originell, nenne ich dieses Verzeichnis “godot“.
+Um hier ein wenig Ordnung reinzubringen, speicher ich alle meine Godot-Projekte zusammen in einem Ordner. Ganz originell, nenne ich dieses Verzeichnis “Godot“.
 
 Wenn ich in Godot => Menü(Editor) ⇒ Menüpunkt(Editoreinstellungen) auswähle gelange ich in ein Dialogfenster dort:  
 Filesystem ⇒ Directories ⇒ Default Project Path = C:\Users\???\Documents\Godot
