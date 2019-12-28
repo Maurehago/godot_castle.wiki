@@ -19,7 +19,5 @@ Hierdurch wird die aktuelle Position in der Burg gesichert und so ein zurückkom
 
 In der eigenen Szene, kann man bezugnehmend zu seinem Thema, gerne Godot alles abverlangen. So ist es Offensichtlich was Godot leistet und was nicht. Alle Szenen außerhalb von der Burg werden mit der Taste[Ende] verlassen und führen automatisch wieder am alten Ort in der Burg zurück. Genau so sollte der SzenenReder über die Taste [TAB] aufrufbar sein.
 
-## SzenenReder
-Der SzenenReder ließt die angegebene Datei “Szenenname.tscn“ aus. Zusätzlich ist es möglich einen Text in der Formatierung “BBCode“ anzufügen. Hierbei erhält die Datei den Namen “Szenenname.bbc“. Bei der BBC-Formatierung sind neben Schrift-Formatierung auch das einbinden von Bildern und Verlinkungen möglich. Nähere Angaben unter:
-[BBC-Formatierung](https://docs.godotengine.org/en/3.1/tutorials/gui/bbcode_in_richtextlabel.html "Godot-Anleitung BBC")
+
 
