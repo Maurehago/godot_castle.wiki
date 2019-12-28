@@ -3,9 +3,9 @@
 [Home](https://github.com/Maurehago/godot_castle/wiki/Home)  
 [Kundmachung](https://github.com/Maurehago/godot_castle/wiki/Kundmachung)  
 [GitHub](https://github.com/Maurehago/godot_castle/wiki/GitHub)  
+[Material](https://github.com/Maurehago/godot_castle/wiki/Material)  
 [Verzeichnis](https://github.com/Maurehago/godot_castle/wiki/Verzeichnis)  
 [Player-AddOn](https://github.com/Maurehago/godot_castle/wiki/Player-AddOn)  
-[Material](https://github.com/Maurehago/godot_castle/wiki/Material)  
 [Vitrine](https://github.com/Maurehago/godot_castle/wiki/Vitrinen)  
 [SzenenReder](https://github.com/Maurehago/godot_castle/wiki/SzenenReder)  
 
