@@ -1,7 +1,7 @@
 ## Versionskontrollsystem
 Bei der Erstellung eines Projektes kann ein Fehler, wochenlange Arbeit ruinieren. Die Software Git hilft uns hier Speicherpunkte zu erzeugen zu denen man jederzeit wieder zurückkehren kann. Unter Windows können wir den git-Befehl mit seinen Parametern entweder in Git Bash, der Eingabeaufforderung oder der Powershell eingeben und ausführen. Wie der Workflow bei anderen Betriebssystemen ist, kann ich leider nicht beschreiben. Jedoch glaube ich, dass es vergleichbar ist.
 
-Über die Webseite [GitHub](https://github.com/Maurehago/godot_castle) können wir dieses Projekt, allen interessierten Usern zur Verfügung stellen. Um an diesem Projekt mitzuarbeiten und das Ergebnis seiner Arbeit wieder nach GitHub hochzuladen, bedarf es eines eigenen Account auf diesem Server.
+Über die Webseite [GitHub](https://github.com/Maurehago/godot_castle) können wir dieses Projekt, allen interessierten Usern zur Verfügung stellen. Jeder kann es downloaden und in Godot inportieren. Um an diesem Projekt mitzuarbeiten und das Ergebnis seiner Arbeit wieder nach GitHub hochzuladen, bedarf es eines eigenen Account auf diesem Server.
 
 ## Git installieren und einrichten
 Hier [Git](https://git-scm.com/) runterladen und installieren.  
